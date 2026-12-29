@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rekaman Khotbah | GKIm Saron Cirebon</title>
+  <meta name="description" content="Arsip rekaman pemberitaan Firman Tuhan GKIm Saron Cirebon berdasarkan seri dan topik." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#5C1BA8',
+            'accent-1': '#800080',
+            canvas: '#FFFFFF',
+            hairline: '#D6D5D1',
+            'neutral-1': '#383838',
+            'neutral-2': '#F8F7F4',
+            'neutral-3': '#111111',
+            muted: '#646464',
+            'blue-hover': '#1D4ED8',
+            'blue-sky': '#60A5FA',
+          },
+          fontFamily: {
+            display: ['Epilogue', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-canvas text-neutral-1 antialiased">
+  <div id="page-curtain" class="page-curtain" aria-hidden="true">
+    <p class="loader-brand">GKIm Saron Cirebon</p>
+    <div class="loader-track"><div class="loader-fill"></div></div>
+  </div>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <header class="surface-dark bg-neutral-3 border-b border-white/15 sticky top-0 z-50">
+    <div class="jpcc-container">
+      <div class="flex items-center justify-between h-[72px] gap-4">
+        <a href="index.html" class="font-display font-semibold text-base sm:text-lg text-white tracking-normal shrink-0 flex items-center gap-3 min-h-[44px]">
+          <img src="public/LOGO%20GKIM%20BW.png" width="40" height="40" alt="Logo GKIm Saron Cirebon" class="w-10 h-10 object-contain bg-white p-0.5 shrink-0" />
+          <span>GKIm Saron Cirebon</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Navigasi Utama">
+          <a href="index.html" class="nav-link">Beranda</a>
+          <a href="tentang.html" class="nav-link">Tentang Kami</a>
+          <a href="jadwal.html" class="nav-link">Jadwal</a>
+          <a href="khotbah.html" class="nav-link active" aria-current="page">Khotbah</a>
+          <a href="acara.html" class="nav-link">Acara</a>
+          <a href="komunitas.html" class="nav-link">Komunitas</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="#arsip-rekaman" class="hidden sm:inline-flex btn-primary-brand px-5 min-h-[44px] text-sm uppercase tracking-[0.7px]">
+            Rekaman Khotbah
+          </a>
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            class="lg:hidden btn-outline-dark px-3 min-w-[44px] min-h-[44px] text-xs uppercase tracking-[0.7px]"
+          >
+            <span id="icon-menu-open">Menu</span>
+            <span id="icon-menu-close" class="hidden">Tutup</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-drawer hidden lg:hidden">
+      <nav class="jpcc-container py-4 divide-y divide-white/15" aria-label="Navigasi Mobile">
+        <a href="index.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Beranda</a>
+        <a href="tentang.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Tentang Kami</a>
+        <a href="jadwal.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Jadwal</a>
+        <a href="khotbah.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] font-medium text-white" aria-current="page">Khotbah</a>
+        <a href="acara.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Acara</a>
+        <a href="komunitas.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Komunitas</a>
+        <div class="pt-4 pb-2">
+          <a href="#arsip-rekaman" class="btn-primary-brand w-full uppercase tracking-[0.7px]">
+            Rekaman Khotbah
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Featured sermon recording -->
+    <section class="surface-dark bg-neutral-3 text-white py-14 lg:py-20">
+      <div class="jpcc-container">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 reveal reveal-down">
+          <div>
+            <p class="ui-caps text-[#D6D5D1] mb-2">Pemberitaan Firman</p>
+            <h1 class="display-page text-white">Rekaman Khotbah</h1>
+          </div>
+          <p class="text-sm text-[#D6D5D1]">Rekaman kebaktian tersedia dalam bentuk arsip</p>
+        </div>
+
+        <div class="media-placeholder-dark aspect-video mb-6 reveal reveal-up" data-delay="1">
+          <p class="ui-caps text-white mb-2">[Placeholder: Rekaman Khotbah Terbaru]</p>
+          <p class="text-xs text-[#9F9DA3] max-w-md">
+            Sematkan rekaman video atau audio pemberitaan Firman terbaru GKIm Saron Cirebon pada area 16:9 ini.
+          </p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pt-4 border-t border-white/15 reveal reveal-up" data-delay="2">
+          <div>
+            <h2 class="font-display font-semibold text-xl sm:text-2xl text-white mb-1">[Judul Rekaman Khotbah Terbaru]</h2>
+            <p class="text-sm text-[#D6D5D1]">[Nama Hamba Tuhan] &middot; [Tanggal Kebaktian] &middot; [Nas Alkitab]</p>
+          </div>
+          <p class="text-xs text-[#9F9DA3]">Tautan rekaman video/audio dan ringkasan akan aktif setelah URL resmi diunggah.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recording archive filter & grid -->
+    <section id="arsip-rekaman" class="bg-canvas py-16 lg:py-20 section-transition-target">
+      <div class="jpcc-container">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 mb-8 border-b border-hairline reveal reveal-left">
+          <div>
+            <h2 class="font-display font-semibold text-2xl sm:text-3xl text-neutral-3 mb-2">Arsip Rekaman</h2>
+            <p class="text-sm text-muted">Saring berdasarkan seri eksposisi, topik, atau cari judul dan pengkhotbah.</p>
+          </div>
+
+          <div class="w-full lg:w-80">
+            <label for="sermon-search" class="block text-xs uppercase tracking-[0.7px] font-medium text-neutral-3 mb-2">
+              Cari Rekaman
+            </label>
+            <input
+              id="sermon-search"
+              type="search"
+              placeholder="Ketik judul atau pengkhotbah"
+              class="w-full min-h-[44px] px-4 py-2 bg-canvas border border-hairline text-base text-neutral-3 placeholder:text-muted focus:border-blue-hover rounded-none"
+            />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-4 mb-10">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div class="flex flex-wrap gap-2" role="group" aria-label="Filter kategori rekaman khotbah">
+              <button type="button" data-sermon-filter="semua" aria-pressed="true" class="btn-outline-light">
+                Semua
+              </button>
+              <button type="button" data-sermon-filter="seri" aria-pressed="false" class="btn-outline-light">
+                Seri Khotbah
+              </button>
+              <button type="button" data-sermon-filter="topik" aria-pressed="false" class="btn-outline-light">
+                Topik
+              </button>
+            </div>
+            <p id="sermon-count" class="text-sm text-muted" aria-live="polite">6 rekaman ditampilkan</p>
+          </div>
+
+          <div id="sermon-subfilters" class="hidden flex flex-wrap gap-2" role="group" aria-label="Filter lanjutan"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <article class="sermon-card reveal reveal-up border border-hairline bg-canvas flex flex-col" data-delay="1" data-category="seri" data-series="Seri Eksposisi A" data-topic="Anugerah & Keselamatan">
+            <div class="media-placeholder-light aspect-video border-x-0 border-t-0 border-b border-hairline">
+              <p class="ui-caps text-xs text-neutral-3">[Placeholder: Thumbnail Rekaman]</p>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <p class="ui-caps text-xs text-primary font-medium mb-2">Seri Eksposisi A</p>
+              <h3 class="font-display font-semibold text-xl text-neutral-3 leading-snug mb-3">[Judul Rekaman 01]</h3>
+              <p class="text-sm text-muted mb-6 flex-1">[Nama Hamba Tuhan] &middot; [Tanggal] &middot; [Durasi]</p>
+              <button
+                type="button"
+                data-open-sermon
+                data-title="[Judul Rekaman 01]"
+                data-speaker="[Nama Hamba Tuhan]"
+                data-date="[Tanggal Kebaktian]"
+                data-duration="[Durasi]"
+                data-tag="Seri Eksposisi A"
+                data-desc="Contoh ringkasan rekaman eksposisi Firman. Ganti dengan rincian dan nas resmi GKIm Saron Cirebon."
+                class="btn-outline-light w-full"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </article>
+
+          <article class="sermon-card reveal reveal-up border border-hairline bg-canvas flex flex-col" data-delay="2" data-category="topik" data-series="" data-topic="Keluarga">
+            <div class="media-placeholder-light aspect-video border-x-0 border-t-0 border-b border-hairline">
+              <p class="ui-caps text-xs text-neutral-3">[Placeholder: Thumbnail Rekaman]</p>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <p class="ui-caps text-xs text-primary font-medium mb-2">Topik: Keluarga</p>
+              <h3 class="font-display font-semibold text-xl text-neutral-3 leading-snug mb-3">[Judul Rekaman 02]</h3>
+              <p class="text-sm text-muted mb-6 flex-1">[Nama Hamba Tuhan] &middot; [Tanggal] &middot; [Durasi]</p>
+              <button
+                type="button"
+                data-open-sermon
+                data-title="[Judul Rekaman 02]"
+                data-speaker="[Nama Hamba Tuhan]"
+                data-date="[Tanggal Kebaktian]"
+                data-duration="[Durasi]"
+                data-tag="Topik: Keluarga"
+                data-desc="Contoh ringkasan rekaman tentang kehidupan keluarga dalam terang Alkitab."
+                class="btn-outline-light w-full"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </article>
+
+          <article class="sermon-card reveal reveal-up border border-hairline bg-canvas flex flex-col" data-delay="3" data-category="seri" data-series="Seri Eksposisi B" data-topic="Doa & Pengudusan">
+            <div class="media-placeholder-light aspect-video border-x-0 border-t-0 border-b border-hairline">
+              <p class="ui-caps text-xs text-neutral-3">[Placeholder: Thumbnail Rekaman]</p>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <p class="ui-caps text-xs text-primary font-medium mb-2">Seri Eksposisi B</p>
+              <h3 class="font-display font-semibold text-xl text-neutral-3 leading-snug mb-3">[Judul Rekaman 03]</h3>
+              <p class="text-sm text-muted mb-6 flex-1">[Nama Hamba Tuhan] &middot; [Tanggal] &middot; [Durasi]</p>
+              <button
+                type="button"
+                data-open-sermon
+                data-title="[Judul Rekaman 03]"
+                data-speaker="[Nama Hamba Tuhan]"
+                data-date="[Tanggal Kebaktian]"
+                data-duration="[Durasi]"
+                data-tag="Seri Eksposisi B"
+                data-desc="Contoh ringkasan rekaman tentang doa dan pengudusan hidup orang percaya."
+                class="btn-outline-light w-full"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </article>
+
+          <article class="sermon-card reveal reveal-up border border-hairline bg-canvas flex flex-col" data-delay="1" data-category="topik" data-series="" data-topic="Pelayanan">
+            <div class="media-placeholder-light aspect-video border-x-0 border-t-0 border-b border-hairline">
+              <p class="ui-caps text-xs text-neutral-3">[Placeholder: Thumbnail Rekaman]</p>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <p class="ui-caps text-xs text-primary font-medium mb-2">Topik: Pelayanan</p>
+              <h3 class="font-display font-semibold text-xl text-neutral-3 leading-snug mb-3">[Judul Rekaman 04]</h3>
+              <p class="text-sm text-muted mb-6 flex-1">[Nama Hamba Tuhan] &middot; [Tanggal] &middot; [Durasi]</p>
+              <button
+                type="button"
+                data-open-sermon
+                data-title="[Judul Rekaman 04]"
+                data-speaker="[Nama Hamba Tuhan]"
+                data-date="[Tanggal Kebaktian]"
+                data-duration="[Durasi]"
+                data-tag="Topik: Pelayanan"
+                data-desc="Contoh ringkasan rekaman mengenai pelayanan sebagai ucapan syukur atas anugerah Allah."
+                class="btn-outline-light w-full"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </article>
+
+          <article class="sermon-card reveal reveal-up border border-hairline bg-canvas flex flex-col" data-delay="2" data-category="seri" data-series="Seri Katekisasi" data-topic="Anugerah & Keselamatan">
+            <div class="media-placeholder-light aspect-video border-x-0 border-t-0 border-b border-hairline">
+              <p class="ui-caps text-xs text-neutral-3">[Placeholder: Thumbnail Rekaman]</p>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <p class="ui-caps text-xs text-primary font-medium mb-2">Seri Katekisasi</p>
+              <h3 class="font-display font-semibold text-xl text-neutral-3 leading-snug mb-3">[Judul Rekaman 05]</h3>
+              <p class="text-sm text-muted mb-6 flex-1">[Nama Hamba Tuhan] &middot; [Tanggal] &middot; [Durasi]</p>
+              <button
+                type="button"
+                data-open-sermon
+                data-title="[Judul Rekaman 05]"
+                data-speaker="[Nama Hamba Tuhan]"
+                data-date="[Tanggal Kebaktian]"
+                data-duration="[Durasi]"
+                data-tag="Seri Katekisasi"
+                data-desc="Contoh ringkasan seri katekisasi dan pokok-pokok iman Reformed."
+                class="btn-outline-light w-full"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </article>
+
+          <article class="sermon-card reveal reveal-up border border-hairline bg-canvas flex flex-col" data-delay="3" data-category="topik" data-series="" data-topic="Anugerah & Keselamatan">
+            <div class="media-placeholder-light aspect-video border-x-0 border-t-0 border-b border-hairline">
+              <p class="ui-caps text-xs text-neutral-3">[Placeholder: Thumbnail Rekaman]</p>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <p class="ui-caps text-xs text-primary font-medium mb-2">Topik: Anugerah &amp; Keselamatan</p>
+              <h3 class="font-display font-semibold text-xl text-neutral-3 leading-snug mb-3">[Judul Rekaman 06]</h3>
+              <p class="text-sm text-muted mb-6 flex-1">[Nama Hamba Tuhan] &middot; [Tanggal] &middot; [Durasi]</p>
+              <button
+                type="button"
+                data-open-sermon
+                data-title="[Judul Rekaman 06]"
+                data-speaker="[Nama Hamba Tuhan]"
+                data-date="[Tanggal Kebaktian]"
+                data-duration="[Durasi]"
+                data-tag="Topik: Anugerah & Keselamatan"
+                data-desc="Contoh ringkasan rekaman tentang karya penebusan Kristus dan kasih karunia Allah."
+                class="btn-outline-light w-full"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div id="sermon-empty-state" class="hidden border border-hairline bg-neutral-2 p-10 mt-8">
+          <h3 class="font-display font-semibold text-xl text-neutral-3 mb-2">Tidak ada rekaman yang sesuai</h3>
+          <p class="text-sm text-muted mb-6">Ubah kata kunci pencarian atau tampilkan kembali seluruh rekaman.</p>
+          <button id="sermon-reset" type="button" class="btn-outline-light">
+            Reset Filter
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="sermon-modal" class="editorial-dialog" aria-labelledby="modal-sermon-title">
+    <div class="media-placeholder-dark aspect-video relative border-x-0 border-t-0">
+      <button id="close-sermon-modal" type="button" aria-label="Tutup detail rekaman" class="btn-outline-dark px-4 text-xs uppercase tracking-[0.7px] absolute top-4 right-4">
+        Tutup
+      </button>
+      <p class="ui-caps text-white">[Placeholder: Pemutar Rekaman Khotbah]</p>
+    </div>
+    <div class="p-6 sm:p-8">
+      <p class="ui-caps text-xs text-primary font-medium mb-2">
+        <span id="modal-sermon-tag"></span> &middot; <span id="modal-sermon-duration"></span>
+      </p>
+      <h3 id="modal-sermon-title" class="font-display font-semibold text-2xl text-neutral-3 mb-2"></h3>
+      <p class="text-sm text-muted mb-4">
+        <span id="modal-sermon-speaker" class="text-neutral-3 font-medium"></span> &middot; <span id="modal-sermon-date"></span>
+      </p>
+      <p id="modal-sermon-desc" class="text-sm text-neutral-1 leading-[1.75] mb-6"></p>
+      <p class="text-xs text-muted border-t border-hairline pt-4">
+        Tautan rekaman video/audio akan aktif setelah URL resmi GKIm Saron Cirebon ditambahkan.
+      </p>
+    </div>
+  </dialog>
+
+  <footer class="surface-dark bg-neutral-3 text-[#D6D5D1] border-t border-white/15">
+    <div class="jpcc-container py-16 lg:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/15">
+        <div class="lg:col-span-5">
+          <div class="flex items-center gap-3 mb-4">
+            <img src="public/LOGO%20GKIM%20BW.png" width="48" height="48" alt="Logo GKIm Saron Cirebon" class="w-12 h-12 object-contain bg-white p-0.5 shrink-0" />
+            <p class="font-display font-semibold text-xl text-white">GKIm Saron Cirebon</p>
+          </div>
+          <p class="text-sm text-[#D6D5D1] leading-[1.7] max-w-sm mb-4">
+            [Alamat Lengkap GKIm Saron Cirebon, Kode Pos]
+          </p>
+          <p class="text-sm text-[#D6D5D1] mb-1">Jam Kantor: [Hari dan Jam Operasional Sekretariat]</p>
+          <p class="text-sm text-[#D6D5D1]">WhatsApp: [Nomor WhatsApp Sekretariat]</p>
+        </div>
+
+        <div class="lg:col-span-4">
+          <p class="ui-caps text-white font-medium mb-4">Navigasi</p>
+          <ul class="grid grid-cols-2 gap-y-2 gap-x-6 text-sm">
+            <li><a href="index.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Beranda</a></li>
+            <li><a href="tentang.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Tentang Kami</a></li>
+            <li><a href="jadwal.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Jadwal Kebaktian</a></li>
+            <li><a href="khotbah.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Rekaman Khotbah</a></li>
+            <li><a href="acara.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Acara &amp; Warta</a></li>
+            <li><a href="komunitas.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Komunitas</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <p class="ui-caps text-white font-medium mb-4">Media Sosial</p>
+          <p class="text-sm text-[#9F9DA3] leading-relaxed">
+            [Tautan resmi Instagram, YouTube, dan Facebook menyusul]
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#9F9DA3]">
+        <p>&copy; 2026 GKIm Saron Cirebon</p>
+        <p>Soli Deo Gloria</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

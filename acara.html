@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalender Acara &amp; Warta Jemaat | GKIm Saron Cirebon</title>
+  <meta name="description" content="Kalender kegiatan bulanan dan informasi Warta Jemaat Mingguan GKIm Saron Cirebon tanpa pendaftaran." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#5C1BA8',
+            'accent-1': '#800080',
+            canvas: '#FFFFFF',
+            hairline: '#D6D5D1',
+            'neutral-1': '#383838',
+            'neutral-2': '#F8F7F4',
+            'neutral-3': '#111111',
+            muted: '#646464',
+            'blue-hover': '#1D4ED8',
+            'blue-sky': '#60A5FA',
+          },
+          fontFamily: {
+            display: ['Epilogue', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-canvas text-neutral-1 antialiased">
+  <div id="page-curtain" class="page-curtain" aria-hidden="true">
+    <p class="loader-brand">GKIm Saron Cirebon</p>
+    <div class="loader-track"><div class="loader-fill"></div></div>
+  </div>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <header class="surface-dark bg-neutral-3 border-b border-white/15 sticky top-0 z-50">
+    <div class="jpcc-container">
+      <div class="flex items-center justify-between h-[72px] gap-4">
+        <a href="index.html" class="font-display font-semibold text-base sm:text-lg text-white tracking-normal shrink-0 flex items-center gap-3 min-h-[44px]">
+          <img src="public/LOGO%20GKIM%20BW.png" width="40" height="40" alt="Logo GKIm Saron Cirebon" class="w-10 h-10 object-contain bg-white p-0.5 shrink-0" />
+          <span>GKIm Saron Cirebon</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Navigasi Utama">
+          <a href="index.html" class="nav-link">Beranda</a>
+          <a href="tentang.html" class="nav-link">Tentang Kami</a>
+          <a href="jadwal.html" class="nav-link">Jadwal</a>
+          <a href="khotbah.html" class="nav-link">Khotbah</a>
+          <a href="acara.html" class="nav-link active" aria-current="page">Acara</a>
+          <a href="komunitas.html" class="nav-link">Komunitas</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="khotbah.html" class="hidden sm:inline-flex btn-primary-brand px-5 min-h-[44px] text-sm uppercase tracking-[0.7px]">
+            Rekaman Khotbah
+          </a>
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            class="lg:hidden btn-outline-dark px-3 min-w-[44px] min-h-[44px] text-xs uppercase tracking-[0.7px]"
+          >
+            <span id="icon-menu-open">Menu</span>
+            <span id="icon-menu-close" class="hidden">Tutup</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-drawer hidden lg:hidden">
+      <nav class="jpcc-container py-4 divide-y divide-white/15" aria-label="Navigasi Mobile">
+        <a href="index.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Beranda</a>
+        <a href="tentang.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Tentang Kami</a>
+        <a href="jadwal.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Jadwal</a>
+        <a href="khotbah.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Khotbah</a>
+        <a href="acara.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] font-medium text-white" aria-current="page">Acara</a>
+        <a href="komunitas.html" class="flex items-center min-h-[44px] text-sm uppercase tracking-[0.7px] text-[#D6D5D1] hover:text-white">Komunitas</a>
+        <div class="pt-4 pb-2">
+          <a href="khotbah.html" class="btn-primary-brand w-full uppercase tracking-[0.7px]">
+            Rekaman Khotbah
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="bg-neutral-2 border-b border-hairline py-16 lg:py-20">
+      <div class="jpcc-container reveal reveal-down">
+        <h1 class="display-page text-neutral-3 mb-4">Kalender Acara &amp; Warta Jemaat</h1>
+        <p class="text-base md:text-lg text-muted leading-[1.8] max-w-2xl">
+          Jadwal rutin Minggu dan Sabtu sesuai informasi GKIm Saron Cirebon. Seluruh agenda bersifat informasi terbuka tanpa pendaftaran.
+        </p>
+      </div>
+    </section>
+
+    <section class="bg-canvas border-b border-hairline py-16 lg:py-20">
+      <div class="jpcc-container">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-8 reveal reveal-left">
+            <div class="flex flex-wrap items-end justify-between gap-4 pb-4 border-b border-neutral-3">
+              <h2 id="calendar-month-label" class="font-display font-semibold text-2xl sm:text-3xl text-neutral-3">Desember 2026</h2>
+              <div class="flex items-center gap-2">
+                <button id="cal-prev" type="button" aria-label="Bulan sebelumnya" class="btn-outline-light px-4">
+                  Sebelumnya
+                </button>
+                <button id="cal-next" type="button" aria-label="Bulan berikutnya" class="btn-outline-light px-4">
+                  Berikutnya
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-7 border-l border-neutral-3 bg-neutral-3 text-white text-xs uppercase tracking-[0.7px] font-medium">
+              <div class="py-3 text-center border-r border-white/15">Min</div>
+              <div class="py-3 text-center border-r border-white/15">Sen</div>
+              <div class="py-3 text-center border-r border-white/15">Sel</div>
+              <div class="py-3 text-center border-r border-white/15">Rab</div>
+              <div class="py-3 text-center border-r border-white/15">Kam</div>
+              <div class="py-3 text-center border-r border-white/15">Jum</div>
+              <div class="py-3 text-center border-r border-white/15">Sab</div>
+            </div>
+
+            <div id="calendar-grid" class="grid grid-cols-7 border-l border-hairline bg-canvas"></div>
+
+            <div class="flex flex-wrap gap-x-6 gap-y-2 pt-4 text-xs text-muted">
+              <span class="inline-flex items-center gap-2">
+                <span class="w-2 h-2 bg-primary inline-block" aria-hidden="true"></span> Ada kegiatan
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <span class="w-3.5 h-3.5 border-2 border-primary bg-neutral-2 inline-block" aria-hidden="true"></span> Hari ini (30 Des)
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <span class="w-3.5 h-3.5 bg-primary inline-block" aria-hidden="true"></span> Tanggal dipilih
+              </span>
+            </div>
+          </div>
+
+          <aside class="lg:col-span-4 border border-hairline bg-neutral-2 p-6 sm:p-7 lg:sticky lg:top-24 reveal reveal-right" data-delay="1" aria-live="polite">
+            <p class="ui-caps text-primary font-medium pb-3 mb-4 border-b border-hairline">Detail Acara</p>
+            <div id="event-detail-panel"></div>
+          </aside>
+        </div>
+
+        <div class="mt-16 pt-12 border-t border-hairline reveal reveal-up">
+          <div class="mb-6">
+            <h2 id="upcoming-month-heading" class="font-display font-semibold text-2xl sm:text-3xl text-neutral-3">Agenda Desember 2026</h2>
+            <p class="text-sm text-muted mt-1">Pilih baris kegiatan untuk menampilkan rinciannya pada panel detail kalender.</p>
+          </div>
+          <div id="upcoming-events-list" class="border-t border-hairline bg-canvas"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="surface-dark bg-neutral-3 text-white py-16 lg:py-20">
+      <div class="jpcc-container">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 mb-10 border-b border-white/15 reveal reveal-down">
+          <div>
+            <p class="ui-caps text-[#D6D5D1] mb-2">Terbit Mingguan</p>
+            <h2 class="font-display font-semibold text-2xl sm:text-4xl text-white">Warta Jemaat Mingguan</h2>
+          </div>
+          <p class="text-sm text-[#9F9DA3]">Format PDF A4</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-7 border border-white/25 p-8 sm:p-10 reveal reveal-left">
+            <p class="ui-caps text-[#D6D5D1] mb-3">Edisi Terbaru</p>
+            <h3 class="font-display font-semibold text-2xl sm:text-3xl text-white mb-4">[Judul Edisi Warta Jemaat GKIm Saron Cirebon]</h3>
+            <p class="text-sm text-[#D6D5D1] leading-[1.8] mb-6">
+              Berisi liturgi kebaktian Minggu, pokok doa syafaat jemaat, jadwal pelayanan, serta pengumuman resmi gereja.
+            </p>
+            <p class="text-xs text-[#9F9DA3] border-t border-white/15 pt-4">
+              Unduhan PDF belum tersedia (file warta resmi akan ditautkan setelah diunggah ke server).
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 divide-y divide-white/15 border-y border-white/15 reveal reveal-right" data-delay="1">
+            <div class="py-5 flex items-center justify-between gap-4">
+              <div>
+                <h4 class="font-display font-semibold text-lg text-white">[Edisi Minggu Sebelumnya]</h4>
+                <p class="text-xs text-[#9F9DA3]">PDF belum tersedia</p>
+              </div>
+              <span class="ui-caps text-xs text-[#D6D5D1] shrink-0">Segera Hadir</span>
+            </div>
+            <div class="py-5 flex items-center justify-between gap-4">
+              <div>
+                <h4 class="font-display font-semibold text-lg text-white">[Edisi Dua Minggu Lalu]</h4>
+                <p class="text-xs text-[#9F9DA3]">PDF belum tersedia</p>
+              </div>
+              <span class="ui-caps text-xs text-[#D6D5D1] shrink-0">Segera Hadir</span>
+            </div>
+            <div class="py-5 flex items-center justify-between gap-4">
+              <div>
+                <h4 class="font-display font-semibold text-lg text-white">[Edisi Tiga Minggu Lalu]</h4>
+                <p class="text-xs text-[#9F9DA3]">PDF belum tersedia</p>
+              </div>
+              <span class="ui-caps text-xs text-[#D6D5D1] shrink-0">Segera Hadir</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="surface-dark bg-neutral-3 text-[#D6D5D1] border-t border-white/15">
+    <div class="jpcc-container py-16 lg:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/15">
+        <div class="lg:col-span-5">
+          <div class="flex items-center gap-3 mb-4">
+            <img src="public/LOGO%20GKIM%20BW.png" width="48" height="48" alt="Logo GKIm Saron Cirebon" class="w-12 h-12 object-contain bg-white p-0.5 shrink-0" />
+            <p class="font-display font-semibold text-xl text-white">GKIm Saron Cirebon</p>
+          </div>
+          <p class="text-sm text-[#D6D5D1] leading-[1.7] max-w-sm mb-4">
+            [Alamat Lengkap GKIm Saron Cirebon, Kode Pos]
+          </p>
+          <p class="text-sm text-[#D6D5D1] mb-1">Jam Kantor: [Hari dan Jam Operasional Sekretariat]</p>
+          <p class="text-sm text-[#D6D5D1]">WhatsApp: [Nomor WhatsApp Sekretariat]</p>
+        </div>
+
+        <div class="lg:col-span-4">
+          <p class="ui-caps text-white font-medium mb-4">Navigasi</p>
+          <ul class="grid grid-cols-2 gap-y-2 gap-x-6 text-sm">
+            <li><a href="index.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Beranda</a></li>
+            <li><a href="tentang.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Tentang Kami</a></li>
+            <li><a href="jadwal.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Jadwal Kebaktian</a></li>
+            <li><a href="khotbah.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Rekaman Khotbah</a></li>
+            <li><a href="acara.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Acara &amp; Warta</a></li>
+            <li><a href="komunitas.html" class="text-[#D6D5D1] hover:text-white hover:underline underline-offset-4 inline-flex items-center min-h-[36px]">Komunitas</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <p class="ui-caps text-white font-medium mb-4">Media Sosial</p>
+          <p class="text-sm text-[#9F9DA3] leading-relaxed">
+            [Tautan resmi Instagram, YouTube, dan Facebook menyusul]
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#9F9DA3]">
+        <p>&copy; 2026 GKIm Saron Cirebon</p>
+        <p>Soli Deo Gloria</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
